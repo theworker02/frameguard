@@ -15,7 +15,7 @@
   <a href="https://pub.dev/packages/frameguard"><img alt="likes" src="https://img.shields.io/pub/likes/frameguard?label=likes&color=2F4F4F" /></a>
   <a href="https://github.com/theworker02/frameguard/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/theworker02/frameguard/ci.yml?branch=main&label=CI&logo=github" /></a>
   <a href="https://github.com/theworker02/frameguard/actions/workflows/pages.yml"><img alt="Pages" src="https://img.shields.io/github/actions/workflow/status/theworker02/frameguard/pages.yml?branch=main&label=Pages&logo=github" /></a>
-  <a href="LICENSE"><img alt="license" src="https://img.shields.io/badge/license-Proprietary%20(source--available)-2F6F4E" /></a>
+  <a href="LICENSE"><img alt="license" src="https://img.shields.io/badge/license-MIT-2F6F4E" /></a>
 </p>
 
 <p align="center">
@@ -393,7 +393,7 @@ Bug reports & ideas: [Issues](https://github.com/theworker02/frameguard/issues)
 
 ## License
 
-**Source-available proprietary** â€” evaluation under [LICENSE](./LICENSE); commercial / production use via [COMMERCIAL.md](./COMMERCIAL.md). See [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md) and [NOTICE](./NOTICE).
+**MIT** — commercial and production use are permitted under [LICENSE](./LICENSE). For optional agreements, see [COMMERCIAL.md](./COMMERCIAL.md). See the historical [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md) and [NOTICE](./NOTICE).
 
 
 ## Support development
@@ -412,7 +412,7 @@ Bug reports & ideas: [Issues](https://github.com/theworker02/frameguard/issues)
 
 ## License & acquisition
 
-This project is **proprietary**. Production use, redistribution, and commercial deployment require a written commercial license or completed acquisition. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
+The MIT License permits production use, redistribution and commercial deployment. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
 
 ## Acquisition diligence
 
